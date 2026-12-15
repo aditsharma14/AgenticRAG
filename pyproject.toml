@@ -1,0 +1,24 @@
+[project]
+name = "agentic-rag"
+version = "0.2.0"
+description = "Agentic RAG with LangGraph, Groq and HuggingFace embeddings"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain",
+    "langchain-core",
+    "langchain-community",
+    "langchain-text-splitters",
+    "langchain-groq",
+    "langchain-huggingface",
+    "langgraph",
+    "sentence-transformers",
+    "faiss-cpu",
+    "pydantic",
+    "python-dotenv",
+    "certifi",
+    "beautifulsoup4",
+    "pypdf",
+    "wikipedia",
+    "streamlit",
+]

@@ -1,0 +1,16 @@
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-groq
+langchain-huggingface
+langgraph
+sentence-transformers
+faiss-cpu
+pydantic
+python-dotenv
+certifi
+beautifulsoup4
+pypdf
+wikipedia
+streamlit
